@@ -10,15 +10,17 @@ namespace Domain.Entities;
 public class Product : Entity<Guid>
 {
     public string Name { get; set; }
+    public string Description { get; set; }
 
     public Product()
     {
         
     }
 
-    public Product(Guid id, string name)
+    public Product(Guid id, string name, string description)
     {
         Id = id;
         Name = name;
+        Description = description;
     }
 }

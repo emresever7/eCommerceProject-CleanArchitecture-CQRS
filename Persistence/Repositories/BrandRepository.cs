@@ -1,4 +1,4 @@
-﻿using Application.Services;
+﻿using Application.Services.Repositories;
 using Core.Persistence.Dynamic;
 using Core.Persistence.Paging;
 using Core.Persistence.Repositories;

@@ -4,9 +4,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Application.Features.Products.Commands.Create
+namespace Application.Features.Products.Commands.Create;
+
+public class CreatedProductResponse
 {
-    internal class CreatedProductResponse
-    {
-    }
+    public Guid Id { get; set; }
+    public string Name { get; set; }
+    public string Description { get; set; }
+    public DateTime CreatedDate { get; set; }
 }
